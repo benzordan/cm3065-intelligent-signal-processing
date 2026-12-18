@@ -1,0 +1,2 @@
+your_sentence2.wav|es|¿Dónde está la puerta de embarque?
+your_sentence1.wav|en|Where is the boarding gate?
